@@ -48,6 +48,13 @@
 
 </div>
 
+
+<p align="center">
+  <a href="https://github.com/smartworldarafath/ONE-HAND-Operation_PLUS/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/ONE-HAND-Operation_PLUS/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/ONE-HAND-Operation_PLUS/"><img src="https://hits.sh/github.com/smartworldarafath/ONE-HAND-Operation_PLUS.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/ONE-HAND-Operation_PLUS/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/ONE-HAND-Operation_PLUS?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 ## Overview
 
 **One Hand Operation+** (`v9.4.23.0`) is ported from **Samsung Good Lock / One UI** and engineered to run across **all non-Samsung Android 14–16+ devices** without requiring root access.
